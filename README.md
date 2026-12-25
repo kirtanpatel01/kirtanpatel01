@@ -1,28 +1,20 @@
 # Hi, I'm Kirtan Patel 👋
 
-### Senior Developer | Full Stack Engineer
+### Full Stack Engineer
 
 I build scalable web applications, reliable backend systems, and modern digital products. I enjoy working across the stack, designing software architectures, solving complex engineering problems, and turning ideas into production-ready products.
 
-Currently leading technology development and architectural design at **AskDigi**, focusing on scalable systems, platform reliability, and technical delivery.
+Previously worked as a Full Stack Engineer at **[Algorion Research & Analysis Pvt. Ltd.](https://algorion.in)**, building ERP & POS systems, production interfaces, and scalable frontend architectures.
 
 ### Currently
 
-- Leading core technology development and architectural design at AskDigi.
-- Building internal systems and client-facing digital platforms.
-- Working on scalable architectures, APIs, system reliability, and security.
+- Building scalable full-stack web applications, APIs, and modern digital products.
+- Focusing on clean UI architecture, performance, and reliable backend workflows.
 - Exploring modern full-stack ecosystems, cloud infrastructure, and developer tooling.
 
 ### Professional Experience
 
-**Senior Developer | [AskDigi](https://askdigi.in)**  
-*October 2026 - Present*
-
-- Leading core technology development and architectural design.
-- Driving system reliability, security, and scalable infrastructure.
-- Managing technical delivery, integrations, and product deployments.
-
-**Full Stack Engineer | [Algorion Research & Analysis](https://algorion.in)**  
+**Full Stack Engineer | [Algorion Research & Analysis Pvt. Ltd.](https://algorion.in)**  
 *January 2026 - October 2026*
 
 - Initially built Moreganise, an ERP and POS platform, from the ground up as the sole developer.
@@ -34,18 +26,12 @@ Currently leading technology development and architectural design at **AskDigi**
 
 A selection of professional products and platforms I've contributed to:
 
-- **[Trev](https://fmoxlay.com)**: Multi-tenant client portal for sprint tracking, requirements scoping, and real-time communication.
-- **[Fmoxlay](https://fmoxlay.com)**: Product engineering studio platform focused on custom software, cloud-native architecture, and applied AI.
-- **[Vedant Invest & Insure](https://www.vedantinvestandinsure.in)**: Financial planning and insurance advisory platform.
-- **[Dart Designer](https://www.dartdesigner.com)**: Creative design and branding studio website.
-- **[Lamour Luxe Beauty](https://lamourluxebeauty.com)**: Beauty and cosmetics e-commerce storefront.
-- **[Algorion AI](https://algorion.in)**: Company website and AI platform.
-
-### Personal Projects & Experiments
-
-- **[Sukoon ki Gali](https://sukoonkigali.kjpatel.me)**: A peaceful, mood-driven collection of curated songs.
-- **[Chatpate Songs](https://chatpate.kjpatel.me)**: Web audio player featuring curated Bollywood, Punjabi, and desi music.
-- **[Plot the Chart](https://plotthechart.kjpatel.workers.dev)**: Open-source data visualization studio and edge-deployed SVG chart generator.
+- **[Lamour Luxe Beauty](https://lamourluxebeauty.com)**: Modern beauty and cosmetics e-commerce storefront with prepaid checkout and real-time order tracking.
+- **[Dart Designer](https://www.dartdesigner.com)**: Creative design and branding studio showcase featuring brand identity, packaging, and UI/UX work.
+- **[Fmoxlay](https://fmoxlay.com)**: Product engineering studio platform highlighting custom software, cloud-native architectures, and applied AI.
+- **[Vedant Invest & Insure](https://www.vedantinvestandinsure.in)**: Financial planning and insurance advisory platform covering mutual funds, protection, and commercial risk.
+- **[Trev](https://fmoxlay.com/trev)**: Multi-tenant client workspace and engineering management platform for sprint tracking, requirements scoping, and real-time messaging.
+- **[Algorion AI](https://algorion.in)**: Official website and AI platform for Algorion Research and Analysis Pvt. Ltd.
 
 ### Tech Stack
 
@@ -63,7 +49,7 @@ A selection of professional products and platforms I've contributed to:
 
 ### Beyond Code
 
-I enjoy exploring system design, experimenting with new technologies, building side projects, and finding creative ways to solve engineering problems.
+I enjoy exploring system design, experimenting with new technologies, and finding creative ways to solve engineering problems.
 
 ### Connect
 
@@ -73,5 +59,3 @@ I enjoy exploring system design, experimenting with new technologies, building s
 - **Email:** kjpatel200022@gmail.com
 
 📍 Vadodara, Gujarat, India | Open to remote collaborations.
-
-> "Build with curiosity. Engineer with purpose. Never stop exploring."
